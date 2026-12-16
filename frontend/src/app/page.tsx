@@ -93,7 +93,7 @@ export default function Home() {
 
                 <p className="mt-4 text-2xl font-bold">
                   <span className="sr-only">Price </span>
-                  {product.price}
+                  EGP {product.price}
                 </p>
 
                 <p className="mt-3 text-sm text-slate-600">
